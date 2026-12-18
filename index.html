@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NrN — C++ and AI Software Developer Portfolio">
+    <title>NrN | Developer Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav-wrapper">
+            <a class="site-title" href="#home">NrN</a>
+            <nav aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div>
+                    <p class="eyebrow">C++ &amp; AI Developer Portfolio</p>
+                    <h1>Hello, I’m <span>NrN</span>.</h1>
+                    <p class="hero-text">
+                        I am a C++ developer and AI/Computer Science student at Full Sail University focused on building fast, lightweight, offline-first software with zero unnecessary bloat. I enjoy working close to the metal on native desktop applications, local GPU inference pipelines, and clean, modular console tools.
+                    </p>
+                    <div class="button-row">
+                        <a class="button primary" href="#projects">View My Projects</a>
+                        <a class="button secondary" href="assets/student-resume.pdf" target="_blank" rel="noopener">View Résumé</a>
+                    </div>
+                </div>
+
+                <img class="profile-image" src="images/profile-placeholder.svg" alt="Profile illustration for NrN">
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container narrow">
+                <p class="section-label">About Me</p>
+                <h2>Who I Am as a Developer</h2>
+                <p>
+                    I have been writing C++ since 1999 and am currently pursuing my Bachelor's degree in AI and Computer Science at Full Sail University. I prefer native, privacy-first software with low RAM overhead and clean separation of concerns over heavy, cloud-dependent apps. Whether I am engineering a standalone multimodal desktop AI workstation or hardening a standard console word processor, I focus on defensive coding, structured Git workflows, and taking full ownership of every line of code.
+                </p>
+
+                <div class="skills-grid">
+                    <article class="info-card">
+                        <h3>Languages</h3>
+                        <p>C++20, HTML, CSS, Win32 API</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Tools</h3>
+                        <p>Visual Studio, Git, GitHub, Dear ImGui, OpenGL 3, CUDA / Vulkan</p>
+                    </article>
+
+                    <article class="info-card">
+                        <h3>Current Focus</h3>
+                        <p>Object-oriented design, defensive file I/O, local AI inference, and clean architecture</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section alternate-background">
+            <div class="container">
+                <p class="section-label">Featured Work</p>
+                <h2>Projects</h2>
+                <p class="section-intro">
+                    A selection of my C++ software engineering work, from modular console tools to native offline AI workstations.
+                </p>
+
+                <div class="project-grid">
+                    <article class="project-card">
+                        <img src="images/project-placeholder.svg" alt="Screenshot placeholder for NrN EDiT console word processor">
+                        <div class="project-content">
+                            <p class="project-type">C++ Console Application</p>
+                            <h3>NrN EDiT (cos_edit)</h3>
+                            <p>
+                                A menu-driven, multi-file C++ console word processor built strictly with standard text-based console I/O and zero external GUI libraries. Users can create, view, append, insert, edit, delete, search/replace, undo, and save or load plain-text (*.txt) documents.
+                            </p>
+
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Decoupled multi-class architecture across Document, EditorEngine, FileStorage, and main.cpp.</li>
+                                <li>In-memory undo snapshot stack with case-sensitive and case-insensitive search and replace.</li>
+                                <li>Exception-safe try/catch input validation with processed-character tracking, whitespace trimming, and overflow guards.</li>
+                            </ul>
+
+                            <h4>What I Learned</h4>
+                            <p>
+                                Hardening file persistence by loading into a temporary buffer before clearing the active document prevented read errors from wiping user work, while clearing oversized binaries from Git history taught me the value of strict .gitignore rules from day one.
+                            </p>
+
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/securenrn-del/cos_edit" target="_blank" rel="noopener">View Repository</a>
+                                <a class="text-link" href="https://github.com/securenrn-del/cos_edit#readme" target="_blank" rel="noopener">Read Docs</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <img src="images/project-placeholder.svg" alt="Screenshot placeholder for Repetere AI desktop workstation">
+                        <div class="project-content">
+                            <p class="project-type">Native Windows C++20 Desktop App</p>
+                            <h3>Repetere AI</h3>
+                            <p>
+                                A commercial, 100% offline multimodal desktop AI workstation built in native C++20, Dear ImGui, GLFW, and OpenGL 3 with zero telemetry and a lightweight base RAM footprint.
+                            </p>
+
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Local GPU inference pipelines powered by CUDA 12 and Vulkan across llama.cpp, stable-diffusion.cpp, and audio conditioning modules.</li>
+                                <li>Completely offline, air-gapped HWID-based licensing with zero cloud dependencies.</li>
+                                <li>Modular native desktop UI optimized for low memory overhead and fast local iteration.</li>
+                            </ul>
+
+                            <h4>What I Learned</h4>
+                            <p>
+                                Architecting, shipping, and supporting a standalone C++20 commercial product end-to-end—from memory optimization and multi-backend GPU compatibility to clean release management and customer licensing.
+                            </p>
+
+                            <div class="project-links">
+                                <a class="text-link" href="https://github.com/securenrn-del/repetereai" target="_blank" rel="noopener">View Repository</a>
+                                <a class="text-link" href="https://www.repetereai.com" target="_blank" rel="noopener">Visit Website</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container narrow contact-section">
+                <p class="section-label">Contact</p>
+                <h2>Let’s Connect</h2>
+                <p>
+                    Check out my code on GitHub or reach out to connect on C++ software development and local AI projects.
+                </p>
+
+                <div class="contact-links">
+                    <a class="button primary" href="https://github.com/securenrn-del" target="_blank" rel="noopener">GitHub</a>
+                    <a class="button secondary" href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">No Linked IN</a>
+                    <a class="button secondary" href="mailto:nrichardson1@student.fullsail.edu">Email</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 NrN. Built with HTML, CSS, GitHub, and GitHub Pages.</p>
+        </div>
+    </footer>
+</body>
+</html>
